@@ -3,41 +3,102 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sign Up</title>
+<title>Join MusicStream</title>
+<link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
 <link rel="stylesheet" href="CSS/style.css">
 </head>
-<body>
+<body class="auth-page">
 
-<div class="container">
-    <h2>Sign Up</h2>
+<div class="auth-container">
+    <div class="auth-header">
+        <div class="logo-section">
+            <div class="music-icon">🎵</div>
+            <h1>MusicStream</h1>
+            <p>Discover. Listen. Enjoy.</p>
+        </div>
+    </div>
 
-    <form>
-        <div class="input-group">
-            <label>Full Name</label>
-            <input type="text" placeholder="Enter your name" required>
+    <div class="auth-form-container">
+        <div class="welcome-section">
+            <h2>Join MusicStream</h2>
+            <p>Create your account and start your musical adventure</p>
+            <div class="music-visual">
+                <div class="note">♫</div>
+                <div class="note">♪</div>
+                <div class="note">♫</div>
+            </div>
         </div>
 
-        <div class="input-group">
-            <label>Email</label>
-            <input type="email" placeholder="Enter your email" required>
-        </div>
+        <form class="auth-form">
+            <div class="input-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Your full name" required>
+                <div class="input-icon">👤</div>
+            </div>
 
-        <div class="input-group">
-            <label>Password</label>
-            <input type="password" placeholder="Create password" required>
-        </div>
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="your@email.com" required>
+                <div class="input-icon">📧</div>
+            </div>
 
-        <div class="input-group">
-            <label>Confirm Password</label>
-            <input type="password" placeholder="Confirm password" required>
-        </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a strong password" required>
+                <div class="input-icon">🔒</div>
+            </div>
 
-        <button type="submit">Create Account</button>
+            <div class="input-group">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" placeholder="Confirm your password" required>
+                <div class="input-icon">🔐</div>
+            </div>
 
-        <div class="link">
-            Already have an account? <a href="login.html">Login</a>
+            <div class="form-options">
+                <label class="checkbox-container">
+                    <input type="checkbox" id="terms" required>
+                    <span class="checkmark"></span>
+                    I agree to the <a href="#" class="terms-link">Terms of Service</a> and <a href="#" class="terms-link">Privacy Policy</a>
+                </label>
+            </div>
+
+            <button type="submit" class="auth-btn">
+                <span class="btn-text">Create Account</span>
+                <span class="btn-icon">🎶</span>
+            </button>
+
+            <div class="divider">
+                <span>or</span>
+            </div>
+
+            <div class="social-login">
+                <button type="button" class="social-btn google">
+                    <span class="social-icon">G</span>
+                    Sign up with Google
+                </button>
+                <button type="button" class="social-btn spotify">
+                    <span class="social-icon">🎵</span>
+                    Sign up with Spotify
+                </button>
+            </div>
+        </form>
+
+        <div class="auth-footer">
+            <p>Already have an account?
+                <a href="login.html" class="auth-link">Sign in here</a>
+            </p>
         </div>
-    </form>
+    </div>
+
+    <div class="auth-bg-decoration">
+        <div class="floating-music">
+            <div class="music-bar bar-1"></div>
+            <div class="music-bar bar-2"></div>
+            <div class="music-bar bar-3"></div>
+            <div class="music-bar bar-4"></div>
+            <div class="music-bar bar-5"></div>
+        </div>
+    </div>
 </div>
 
 <script src="main.js"></script>
