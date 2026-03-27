@@ -6,6 +6,15 @@
 <title>Music Dashboard</title>
 <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
 <link rel="stylesheet" href="CSS/style.css">
+<script>
+// Check if user is logged in, redirect accordingly
+const userEmail = localStorage.getItem('userEmail');
+if (!userEmail) {
+    // Not logged in, redirect to login
+    window.location.href = 'login.html';
+}
+// User is logged in, show dashboard (no redirect needed)
+</script>
 </head>
 <body class="dashboard-page">
 

@@ -174,13 +174,6 @@ document.addEventListener('DOMContentLoaded', function() {
     // Initialize with first song
     updatePlayer(songs[0]);
 
-    // Check if user is logged in (has email in localStorage)
-    const userEmail = localStorage.getItem('userEmail');
-    if (!userEmail && window.location.pathname.includes('index.html')) {
-        // Redirect to login if not logged in and trying to access dashboard
-        window.location.href = 'login.html';
-    }
-
     // Load and display user email from localStorage
     const savedEmail = localStorage.getItem('userEmail');
     if (savedEmail) {
