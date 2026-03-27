@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     localStorage.setItem('userEmail', emailInput.value);
                 }
                 // Redirect to dashboard
-                window.location.href = 'dashboard.html';
+                window.location.href = 'index.html';
             }
         });
     });
@@ -176,7 +176,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Check if user is logged in (has email in localStorage)
     const userEmail = localStorage.getItem('userEmail');
-    if (!userEmail && window.location.pathname.includes('dashboard.html')) {
+    if (!userEmail && window.location.pathname.includes('index.html')) {
         // Redirect to login if not logged in and trying to access dashboard
         window.location.href = 'login.html';
     }
