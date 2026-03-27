@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Dashboard</title>
+<link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard">
+    <div class="sidebar">
+        <div class="logo">
+            <h2>🎵 Music</h2>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav" id="nav-menu">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#search">Search</a></li>
+            <li><a href="#library">Your Library</a></li>
+        </ul>
+        <div class="playlists-section">
+            <h3>Playlists</h3>
+            <ul class="playlist-list">
+                <li><a href="#playlist1">Liked Songs</a></li>
+                <li><a href="#playlist2">My Playlist #1</a></li>
+                <li><a href="#playlist3">Chill Vibes</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="top-bar">
+            <div class="search-bar">
+                <input type="text" placeholder="Search for songs, artists, albums...">
+            </div>
+            <div class="user-profile">
+                <span id="profile-toggle">👤 User</span>
+            </div>
+        </div>
+        <div class="content">
+            <section class="recently-played">
+                <h2>Recently Played</h2>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image">🎵</div>
+                        <h4>Song 1</h4>
+                        <p>Artist 1</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">🎵</div>
+                        <h4>Song 2</h4>
+                        <p>Artist 2</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">🎵</div>
+                        <h4>Song 3</h4>
+                        <p>Artist 3</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">🎵</div>
+                        <h4>Song 4</h4>
+                        <p>Artist 4</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">🎵</div>
+                        <h4>Song 5</h4>
+                        <p>Artist 5</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">🎵</div>
+                        <h4>Song 6</h4>
+                        <p>Artist 6</p>
+                    </div>
+                </div>
+            </section>
+            <section class="made-for-you">
+                <h2>Made for You</h2>
+                <div class="grid">
+                    <div class="card large">
+                        <div class="card-image">🎶</div>
+                        <h4>Discover Weekly</h4>
+                        <p>Your weekly mixtape</p>
+                    </div>
+                    <div class="card large">
+                        <div class="card-image">🎶</div>
+                        <h4>Release Radar</h4>
+                        <p>New music from artists you follow</p>
+                    </div>
+                    <div class="card large">
+                        <div class="card-image">🎶</div>
+                        <h4>Daily Mix 1</h4>
+                        <p>Mix of your favorite genres</p>
+                    </div>
+                    <div class="card large">
+                        <div class="card-image">🎶</div>
+                        <h4>Daily Mix 2</h4>
+                        <p>More of what you love</p>
+                    </div>
+                </div>
+            </section>
+            <section class="playlists">
+                <h2>Your Playlists</h2>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image">📀</div>
+                        <h4>Liked Songs</h4>
+                        <p>123 songs</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">📀</div>
+                        <h4>My Playlist</h4>
+                        <p>45 songs</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">📀</div>
+                        <h4>Chill Vibes</h4>
+                        <p>67 songs</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">📀</div>
+                        <h4>Workout Mix</h4>
+                        <p>89 songs</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">📀</div>
+                        <h4>Road Trip</h4>
+                        <p>34 songs</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">📀</div>
+                        <h4>Study Session</h4>
+                        <p>56 songs</p>
+                    </div>
+                </div>
+            </section>
+            <section class="genres">
+                <h2>Browse by Genre</h2>
+                <div class="grid">
+                    <div class="card genre">
+                        <div class="card-image" style="background: linear-gradient(45deg, #ff6b6b, #ffa500);">🎸</div>
+                        <h4>Rock</h4>
+                    </div>
+                    <div class="card genre">
+                        <div class="card-image" style="background: linear-gradient(45deg, #4ecdc4, #44a08d);">🎹</div>
+                        <h4>Pop</h4>
+                    </div>
+                    <div class="card genre">
+                        <div class="card-image" style="background: linear-gradient(45deg, #a8e6cf, #ffd3a5);">🎺</div>
+                        <h4>Jazz</h4>
+                    </div>
+                    <div class="card genre">
+                        <div class="card-image" style="background: linear-gradient(45deg, #dcedc8, #ffd3a5);">🎻</div>
+                        <h4>Classical</h4>
+                    </div>
+                    <div class="card genre">
+                        <div class="card-image" style="background: linear-gradient(45deg, #ff9ff3, #f368e0);">🎤</div>
+                        <h4>Hip-Hop</h4>
+                    </div>
+                    <div class="card genre">
+                        <div class="card-image" style="background: linear-gradient(45deg, #74b9ff, #0984e3);">🎸</div>
+                        <h4>Electronic</h4>
+                    </div>
+                </div>
+            </section>
+            <section class="artists">
+                <h2>Artists You Follow</h2>
+                <div class="grid">
+                    <div class="card artist">
+                        <div class="card-image" style="border-radius: 50%; background: #ff6b6b;">👤</div>
+                        <h4>Artist A</h4>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card artist">
+                        <div class="card-image" style="border-radius: 50%; background: #4ecdc4;">👤</div>
+                        <h4>Artist B</h4>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card artist">
+                        <div class="card-image" style="border-radius: 50%; background: #a8e6cf;">👤</div>
+                        <h4>Artist C</h4>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card artist">
+                        <div class="card-image" style="border-radius: 50%; background: #dcedc8;">👤</div>
+                        <h4>Artist D</h4>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card artist">
+                        <div class="card-image" style="border-radius: 50%; background: #ff9ff3;">👤</div>
+                        <h4>Artist E</h4>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card artist">
+                        <div class="card-image" style="border-radius: 50%; background: #74b9ff;">👤</div>
+                        <h4>Artist F</h4>
+                        <p>Artist</p>
+                    </div>
+                </div>
+            </section>
+            <section class="songs">
+                <h2>Popular Songs</h2>
+                <div class="song-list">
+                    <div class="song-item" data-song="Blinding Lights" data-artist="The Weeknd" data-duration="3:20">
+                        <div class="song-info">
+                            <h4>Blinding Lights</h4>
+                            <p>The Weeknd</p>
+                        </div>
+                        <span class="duration">3:20</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                    <div class="song-item" data-song="Watermelon Sugar" data-artist="Harry Styles" data-duration="2:54">
+                        <div class="song-info">
+                            <h4>Watermelon Sugar</h4>
+                            <p>Harry Styles</p>
+                        </div>
+                        <span class="duration">2:54</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                    <div class="song-item" data-song="Levitating" data-artist="Dua Lipa" data-duration="3:23">
+                        <div class="song-info">
+                            <h4>Levitating</h4>
+                            <p>Dua Lipa</p>
+                        </div>
+                        <span class="duration">3:23</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                    <div class="song-item" data-song="Good 4 U" data-artist="Olivia Rodrigo" data-duration="2:58">
+                        <div class="song-info">
+                            <h4>Good 4 U</h4>
+                            <p>Olivia Rodrigo</p>
+                        </div>
+                        <span class="duration">2:58</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                    <div class="song-item" data-song="Stay" data-artist="The Kid Laroi & Justin Bieber" data-duration="2:21">
+                        <div class="song-info">
+                            <h4>Stay</h4>
+                            <p>The Kid Laroi & Justin Bieber</p>
+                        </div>
+                        <span class="duration">2:21</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                    <div class="song-item" data-song="Peaches" data-artist="Justin Bieber ft. Daniel Caesar & Giveon" data-duration="3:18">
+                        <div class="song-info">
+                            <h4>Peaches</h4>
+                            <p>Justin Bieber ft. Daniel Caesar & Giveon</p>
+                        </div>
+                        <span class="duration">3:18</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                    <div class="song-item" data-song="Drivers License" data-artist="Olivia Rodrigo" data-duration="4:02">
+                        <div class="song-info">
+                            <h4>Drivers License</h4>
+                            <p>Olivia Rodrigo</p>
+                        </div>
+                        <span class="duration">4:02</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                    <div class="song-item" data-song="As It Was" data-artist="Harry Styles" data-duration="2:47">
+                        <div class="song-info">
+                            <h4>As It Was</h4>
+                            <p>Harry Styles</p>
+                        </div>
+                        <span class="duration">2:47</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<div class="profile-dropdown" id="profile-dropdown">
+    <div class="profile-header">
+        <div class="profile-avatar">👤</div>
+        <div class="profile-info">
+            <h4>John Doe</h4>
+            <p>john.doe@example.com</p>
+        </div>
+    </div>
+    <ul class="profile-menu">
+        <li><a href="#account">Account</a></li>
+        <li><a href="#settings">Settings</a></li>
+        <li><a href="#subscription">Subscription</a></li>
+        <li><a href="#help">Help & Support</a></li>
+        <li class="divider"></li>
+        <li><a href="login.html" id="logout">Log Out</a></li>
+    </ul>
+</div>
+
+<div class="music-player-bar">
+    <div class="player-info">
+        <div class="song-thumb">🎵</div>
+        <div class="song-details">
+            <h4>Blinding Lights</h4>
+            <p>The Weeknd</p>
+        </div>
+    </div>
+    <div class="player-controls">
+        <button id="shuffle">🔀</button>
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+        <button id="repeat">🔁</button>
+    </div>
+    <div class="progress-container">
+        <span>0:00</span>
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        <span>3:20</span>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html></content>
+<parameter name="filePath">c:\Users\pawar\Desktop\website-test\dashboard.html
